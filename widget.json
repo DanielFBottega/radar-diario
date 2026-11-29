@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-11-28T08:24:14-03:00",
-  "data": "Sáb, 28 nov",
+  "atualizado": "2026-11-29T08:24:00-03:00",
+  "data": "Dom, 29 nov",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "SAP confirma ataque e código alterado no GitHub",
-      "resumo": "Japão prevê punir IA sem proteção cibernética; OpenAI processa a Apple de volta.",
+      "titulo": "College Board é invadido e suspende ajuda financeira",
+      "resumo": "Skills falsas para agentes instalam trojan; monitor de IA pode dar falsa segurança.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 24",
-      "titulo": "João 8:31–47 · A verdade vos libertará",
-      "resumo": "Para memorizar: João 8:32.",
+      "rotulo": "Estudo · Dia 25",
+      "titulo": "João 8:48–59 · Antes que Abraão existisse, eu sou",
+      "resumo": "Para memorizar: João 8:58.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 24",
-      "titulo": "Baixo pedal em Ré (D)",
-      "resumo": "G/D e A/D sobre Ré, intro com Em7/D e baixo subindo com A/C#.",
+      "rotulo": "Teclado · Dia 25",
+      "titulo": "Diminutos de passagem em Lá (A)",
+      "resumo": "A#° entre A e Bm, D#° entre D e A/E, e os dois juntos num louvor.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
