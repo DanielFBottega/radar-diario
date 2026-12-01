@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-11-30T08:24:00-03:00",
-  "data": "Seg, 30 nov",
+  "atualizado": "2026-12-01T08:24:00-03:00",
+  "data": "Ter, 1 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "AWS lança Docs, Sheets e Slides com agentes de IA",
-      "resumo": "DeepSeek Harness é suspeito em furto de cripto; CIOs devem errar meta de ROI da IA.",
+      "titulo": "Canadá detecta invasão com IA em redes federais",
+      "resumo": "Worm PolinRider infecta 7,6 mil repos no GitHub; Anthropic adia treino do próximo modelo.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 26",
-      "titulo": "João 9:1–12 · Para que se manifestem as obras de Deus",
-      "resumo": "Para memorizar: João 9:5.",
+      "rotulo": "Estudo · Dia 27",
+      "titulo": "João 9:13–34 · Uma coisa sei: eu era cego e agora vejo",
+      "resumo": "Para memorizar: João 9:25.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 26",
-      "titulo": "Dominantes secundárias em Mi (E)",
-      "resumo": "B7 → E, C#7 → F#m e a corrente G#7 → C#m → C#7 → F#m → B7 → E.",
+      "rotulo": "Teclado · Dia 27",
+      "titulo": "Baixo pedal em Fá (F)",
+      "resumo": "Dó no baixo sob F/C e Bb/C, Bb/C → C7sus4 → C7 → F e intro com pedal na tônica.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
