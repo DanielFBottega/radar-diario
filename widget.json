@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-01T08:24:00-03:00",
-  "data": "Ter, 1 dez",
+  "atualizado": "2026-12-02T08:23:52-03:00",
+  "data": "Qua, 2 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "Canadá detecta invasão com IA em redes federais",
-      "resumo": "Worm PolinRider infecta 7,6 mil repos no GitHub; Anthropic adia treino do próximo modelo.",
+      "titulo": "Modelo da Anthropic acha falha de 18 anos em firmware",
+      "resumo": "Amazon lança o Ergo, de pesos abertos; Nvidia e Cerebras dividem inferência entre chips.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 27",
-      "titulo": "João 9:13–34 · Uma coisa sei: eu era cego e agora vejo",
-      "resumo": "Para memorizar: João 9:25.",
+      "rotulo": "Estudo · Dia 28",
+      "titulo": "João 9:35–10:6 · Lançado fora, chamado pelo nome",
+      "resumo": "Para memorizar: João 10:3.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 27",
-      "titulo": "Baixo pedal em Fá (F)",
-      "resumo": "Dó no baixo sob F/C e Bb/C, Bb/C → C7sus4 → C7 → F e intro com pedal na tônica.",
+      "rotulo": "Teclado · Dia 28",
+      "titulo": "Levadas de mão esquerda em Si bemol (Bb)",
+      "resumo": "Fundamental + oitava, arpejo 1–5–8–5 e baixo descendo por inversões até 72 bpm.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
