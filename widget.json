@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-02T08:23:52-03:00",
-  "data": "Qua, 2 dez",
+  "atualizado": "2026-12-03T08:24:00-03:00",
+  "data": "Qui, 3 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "Modelo da Anthropic acha falha de 18 anos em firmware",
-      "resumo": "Amazon lança o Ergo, de pesos abertos; Nvidia e Cerebras dividem inferência entre chips.",
+      "titulo": "Claude passa a rodar no data center do cliente",
+      "resumo": "Google lança Gemini 4 Live; Accenture e Jio criam empresa de IA com US$ 480 mi.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 28",
-      "titulo": "João 9:35–10:6 · Lançado fora, chamado pelo nome",
-      "resumo": "Para memorizar: João 10:3.",
+      "rotulo": "Estudo · Dia 29",
+      "titulo": "João 10:7–21 · A porta e o bom pastor",
+      "resumo": "Para memorizar: João 10:11.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 28",
-      "titulo": "Levadas de mão esquerda em Si bemol (Bb)",
-      "resumo": "Fundamental + oitava, arpejo 1–5–8–5 e baixo descendo por inversões até 72 bpm.",
+      "rotulo": "Teclado · Dia 29",
+      "titulo": "Intro com 9ª e sus2 em Mi bemol (Eb)",
+      "resumo": "Eb(9), Ebsus2 e Bbsus4 numa intro de oito compassos com baixo descendo, até 68 bpm.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
