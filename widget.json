@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-05T08:24:00-03:00",
-  "data": "Sáb, 5 dez",
+  "atualizado": "2026-12-06T08:23:41-03:00",
+  "data": "Dom, 6 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "Cognition, do Devin, capta US$ 3 bi e vale US$ 78 bi",
-      "resumo": "OpenAI dá 50% de desconto a governos da Califórnia; Chrome vai barrar chaves P-256.",
+      "titulo": "IA de Cambridge achou todos os 13 cânceres de rim",
+      "resumo": "OpenAI e Anthropic veem falhas em criptografia; TSMC põe +US$ 100 bi no Arizona.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 31",
-      "titulo": "João 11:1–16 · Não é para morte",
-      "resumo": "Para memorizar: João 11:4.",
+      "rotulo": "Estudo · Dia 32",
+      "titulo": "João 11:17–37 · A ressurreição e a vida",
+      "resumo": "Para memorizar: João 11:25.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 31",
-      "titulo": "Dominantes secundárias em Sol (G)",
-      "resumo": "B7 → Em e A7 → D, depois G · B7 · Em · C · A7 · D · G, de 63 até 76 bpm.",
+      "rotulo": "Teclado · Dia 32",
+      "titulo": "Baixo pedal em Ré (D)",
+      "resumo": "D · G/D · D, depois D · A/D · G/D · D e soltura do pedal, de 60 até 72 bpm.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
