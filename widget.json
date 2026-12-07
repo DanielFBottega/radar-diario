@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-06T08:23:41-03:00",
-  "data": "Dom, 6 dez",
+  "atualizado": "2026-12-07T08:24:00-03:00",
+  "data": "Seg, 7 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "IA de Cambridge achou todos os 13 cânceres de rim",
-      "resumo": "OpenAI e Anthropic veem falhas em criptografia; TSMC põe +US$ 100 bi no Arizona.",
+      "titulo": "NSA estuda controlar pesquisa de IA em criptografia",
+      "resumo": "FBI alerta para ataques com agentes de IA; FAR-1 da Amazon já roda em 500 robôs.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 32",
-      "titulo": "João 11:17–37 · A ressurreição e a vida",
-      "resumo": "Para memorizar: João 11:25.",
+      "rotulo": "Estudo · Dia 33",
+      "titulo": "João 11:38–57 · Lázaro, sai para fora",
+      "resumo": "Para memorizar: João 11:40.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 32",
-      "titulo": "Baixo pedal em Ré (D)",
-      "resumo": "D · G/D · D, depois D · A/D · G/D · D e soltura do pedal, de 60 até 72 bpm.",
+      "rotulo": "Teclado · Dia 33",
+      "titulo": "Levadas de mão esquerda em Lá (A)",
+      "resumo": "Oitavas, fundamental + quinta e arpejo com E/G#, de 60 até 72 bpm.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
