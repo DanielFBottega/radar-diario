@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-08T08:23:00-03:00",
-  "data": "Ter, 8 dez",
+  "atualizado": "2026-12-09T08:23:00-03:00",
+  "data": "Qua, 9 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "Falha em driver Nvidia abre invasão a data center de IA",
-      "resumo": "Nvidia atrasa balanço e ações caem; Copilot Fusion chega a todos os planos.",
+      "titulo": "OpenAI e Anthropic veem falhas na criptografia",
+      "resumo": "531 sites miram agentes de código; QuickBooks chega ao Claude com plugins.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 34",
-      "titulo": "João 12:1–19 · Perfume em Betânia, palmas em Jerusalém",
-      "resumo": "Para memorizar: João 12:3.",
+      "rotulo": "Estudo · Dia 35",
+      "titulo": "João 12:20–36 · O grão de trigo que cai na terra",
+      "resumo": "Para memorizar: João 12:24.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 34",
-      "titulo": "Rearranjo de intro em Mi (E)",
-      "resumo": "Baixo descendo E·B/D#·C#m·A, add9, sus4 e intro de 4 compassos a 70 bpm.",
+      "rotulo": "Teclado · Dia 35",
+      "titulo": "Dominantes secundárias em Fá (F)",
+      "resumo": "A7→Dm e D7→Gm, rota com baixo cromático A7/C# e D7/F#, C7sus4 a 72 bpm.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
