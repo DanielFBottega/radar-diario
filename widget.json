@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-09T08:23:00-03:00",
-  "data": "Qua, 9 dez",
+  "atualizado": "2026-12-10T08:24:00-03:00",
+  "data": "Qui, 10 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "OpenAI e Anthropic veem falhas na criptografia",
-      "resumo": "531 sites miram agentes de código; QuickBooks chega ao Claude com plugins.",
+      "titulo": "OpenAI vai vender varredura de firmware com IA",
+      "resumo": "Ataques a portais de seguro-desemprego nos EUA; Grok Build ganha agentes em equipe.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 35",
-      "titulo": "João 12:20–36 · O grão de trigo que cai na terra",
-      "resumo": "Para memorizar: João 12:24.",
+      "rotulo": "Estudo · Dia 36",
+      "titulo": "João 12:37–50 · A luz que veio ao mundo",
+      "resumo": "Para memorizar: João 12:46.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 35",
-      "titulo": "Dominantes secundárias em Fá (F)",
-      "resumo": "A7→Dm e D7→Gm, rota com baixo cromático A7/C# e D7/F#, C7sus4 a 72 bpm.",
+      "rotulo": "Teclado · Dia 36",
+      "titulo": "Baixo pedal em Si bemol (Bb)",
+      "resumo": "Pedal em Sib: Eb/Bb e F/Bb; pedal em Fá; intro com Cm7/Bb a 68 bpm.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
