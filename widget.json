@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-10T08:24:00-03:00",
-  "data": "Qui, 10 dez",
+  "atualizado": "2026-12-11T08:23:42-03:00",
+  "data": "Sex, 11 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "OpenAI vai vender varredura de firmware com IA",
-      "resumo": "Ataques a portais de seguro-desemprego nos EUA; Grok Build ganha agentes em equipe.",
+      "titulo": "Falhas no F5 BIG-IP e AI Guardrails já são exploradas",
+      "resumo": "Cinco falhas sem correção no orjson; Thinking Machines abre beta do Tinker Serving.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 36",
-      "titulo": "João 12:37–50 · A luz que veio ao mundo",
-      "resumo": "Para memorizar: João 12:46.",
+      "rotulo": "Estudo · Dia 37",
+      "titulo": "João 13:1–20 · O Mestre que lava os pés",
+      "resumo": "Para memorizar: João 13:14.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 36",
-      "titulo": "Baixo pedal em Si bemol (Bb)",
-      "resumo": "Pedal em Sib: Eb/Bb e F/Bb; pedal em Fá; intro com Cm7/Bb a 68 bpm.",
+      "rotulo": "Teclado · Dia 37",
+      "titulo": "Levadas de mão esquerda em Mi bemol (Eb)",
+      "resumo": "Oitava, quinta-oitava e arpejo aberto na esquerda; Eb · Ab · Cm · Bb até 72 bpm.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
