@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-11T08:23:42-03:00",
-  "data": "Sex, 11 dez",
+  "atualizado": "2026-12-12T08:23:38-03:00",
+  "data": "Sáb, 12 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "Falhas no F5 BIG-IP e AI Guardrails já são exploradas",
-      "resumo": "Cinco falhas sem correção no orjson; Thinking Machines abre beta do Tinker Serving.",
+      "titulo": "OpenAI lança GPT-6.3 Astra com alertas de segurança",
+      "resumo": "Grupo chinês ataca 290 organizações com agentes de IA; GitLab oculta instruções a agentes.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 37",
-      "titulo": "João 13:1–20 · O Mestre que lava os pés",
-      "resumo": "Para memorizar: João 13:14.",
+      "rotulo": "Estudo · Dia 38",
+      "titulo": "João 13:21–38 · E era noite: o amor na traição",
+      "resumo": "Para memorizar: João 13:34.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 37",
-      "titulo": "Levadas de mão esquerda em Mi bemol (Eb)",
-      "resumo": "Oitava, quinta-oitava e arpejo aberto na esquerda; Eb · Ab · Cm · Bb até 72 bpm.",
+      "rotulo": "Teclado · Dia 38",
+      "titulo": "Finais rearranjados em Dó (C)",
+      "resumo": "Plagal F → C, IV menor Fm e sus4; final Am7 · F · Fm · Gsus4 · G · C até 70 bpm.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
