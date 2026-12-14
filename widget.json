@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-12T08:23:38-03:00",
-  "data": "Sáb, 12 dez",
+  "atualizado": "2026-12-14T08:25:00-03:00",
+  "data": "Seg, 14 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "OpenAI lança GPT-6.3 Astra com alertas de segurança",
-      "resumo": "Grupo chinês ataca 290 organizações com agentes de IA; GitLab oculta instruções a agentes.",
+      "titulo": "Falha no Azure derruba serviços em várias regiões",
+      "resumo": "Hackers exploram falha crítica no Vite; malware rouba pastas de agentes de código.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 38",
-      "titulo": "João 13:21–38 · E era noite: o amor na traição",
-      "resumo": "Para memorizar: João 13:34.",
+      "rotulo": "Estudo · Dia 40",
+      "titulo": "João 14:15–31 · Outro Consolador e a paz de Jesus",
+      "resumo": "Para memorizar: João 14:27.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 38",
-      "titulo": "Finais rearranjados em Dó (C)",
-      "resumo": "Plagal F → C, IV menor Fm e sus4; final Am7 · F · Fm · Gsus4 · G · C até 70 bpm.",
+      "rotulo": "Teclado · Dia 40",
+      "titulo": "Dominantes secundárias E7 e F#7 (Ré)",
+      "resumo": "E7 → A e F#7 → Bm; D · F#7/A# · Bm · G · E7/G# · A · D até 72 bpm.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
