@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-14T08:25:00-03:00",
-  "data": "Seg, 14 dez",
+  "atualizado": "2026-12-15T08:23:42-03:00",
+  "data": "Ter, 15 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "Falha no Azure derruba serviços em várias regiões",
-      "resumo": "Hackers exploram falha crítica no Vite; malware rouba pastas de agentes de código.",
+      "titulo": "Ataques com IA atingem cerca de 80 órgãos dos EUA",
+      "resumo": "Google lança o Gemini Agent em 4 países; OpenAI estreia o Skydive, que opera o PC por voz.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 40",
-      "titulo": "João 14:15–31 · Outro Consolador e a paz de Jesus",
-      "resumo": "Para memorizar: João 14:27.",
+      "rotulo": "Estudo · Dia 41",
+      "titulo": "João 15:1–17 · A videira verdadeira: permanecer e amar",
+      "resumo": "Para memorizar: João 15:5.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 40",
-      "titulo": "Dominantes secundárias E7 e F#7 (Ré)",
-      "resumo": "E7 → A e F#7 → Bm; D · F#7/A# · Bm · G · E7/G# · A · D até 72 bpm.",
+      "rotulo": "Teclado · Dia 41",
+      "titulo": "Diminutos de passagem em Lá (A)",
+      "resumo": "A#°7 → Bm e D#°7 → A/E; A · A#°7 · Bm7 · D · D#°7 · A/E · E7 · A até 72 bpm.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
