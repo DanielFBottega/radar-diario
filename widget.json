@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-15T08:23:42-03:00",
-  "data": "Ter, 15 dez",
+  "atualizado": "2026-12-16T08:23:41-03:00",
+  "data": "Qua, 16 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "Ataques com IA atingem cerca de 80 órgãos dos EUA",
-      "resumo": "Google lança o Gemini Agent em 4 países; OpenAI estreia o Skydive, que opera o PC por voz.",
+      "titulo": "Vírus se espalha por arquivos de agentes de código",
+      "resumo": "OpenAI propõe agência federal de IA nos EUA; Anthropic roda 8 agentes por funcionário.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 41",
-      "titulo": "João 15:1–17 · A videira verdadeira: permanecer e amar",
-      "resumo": "Para memorizar: João 15:5.",
+      "rotulo": "Estudo · Dia 42",
+      "titulo": "João 15:18–16:4 · Quando o mundo rejeita: perseverar",
+      "resumo": "Para memorizar: João 15:18.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 41",
-      "titulo": "Diminutos de passagem em Lá (A)",
-      "resumo": "A#°7 → Bm e D#°7 → A/E; A · A#°7 · Bm7 · D · D#°7 · A/E · E7 · A até 72 bpm.",
+      "rotulo": "Teclado · Dia 42",
+      "titulo": "Baixo pedal em Mi (E)",
+      "resumo": "E · A/E · B/E em duas alturas; intro com F#m/E; prender e soltar o baixo até 72 bpm.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
