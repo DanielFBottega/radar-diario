@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-16T08:23:41-03:00",
-  "data": "Qua, 16 dez",
+  "atualizado": "2026-12-17T08:23:47-03:00",
+  "data": "Qui, 17 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "Vírus se espalha por arquivos de agentes de código",
-      "resumo": "OpenAI propõe agência federal de IA nos EUA; Anthropic roda 8 agentes por funcionário.",
+      "titulo": "Google lança Gemini Titanium, IA de defesa cibernética",
+      "resumo": "Replit compra o Cline; quatro estados dos EUA pedem à Justiça suspender treinos de IA.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 42",
-      "titulo": "João 15:18–16:4 · Quando o mundo rejeita: perseverar",
-      "resumo": "Para memorizar: João 15:18.",
+      "rotulo": "Estudo · Dia 43",
+      "titulo": "João 16:5–15 · “Convém que eu vá”: a obra do Espírito",
+      "resumo": "Para memorizar: João 16:13.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 42",
-      "titulo": "Baixo pedal em Mi (E)",
-      "resumo": "E · A/E · B/E em duas alturas; intro com F#m/E; prender e soltar o baixo até 72 bpm.",
+      "rotulo": "Teclado · Dia 43",
+      "titulo": "A 9ª que dá cor em Fá (F)",
+      "resumo": "Fadd9 e Bbadd9 em três posições; condução com Gm9 e Cadd9; louvor lento até 74 bpm.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
