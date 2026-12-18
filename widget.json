@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-17T08:23:47-03:00",
-  "data": "Qui, 17 dez",
+  "atualizado": "2026-12-18T08:23:35-03:00",
+  "data": "Sex, 18 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "Google lança Gemini Titanium, IA de defesa cibernética",
-      "resumo": "Replit compra o Cline; quatro estados dos EUA pedem à Justiça suspender treinos de IA.",
+      "titulo": "Anthropic abre catálogo de 270 hipóteses de biologia",
+      "resumo": "IA da OpenAI propõe ataque ao Bitcoin; chip Jalapeño 17x mais eficiente em teste.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 43",
-      "titulo": "João 16:5–15 · “Convém que eu vá”: a obra do Espírito",
-      "resumo": "Para memorizar: João 16:13.",
+      "rotulo": "Estudo · Dia 44",
+      "titulo": "João 16:16–33 · “Eu venci o mundo”",
+      "resumo": "Para memorizar: João 16:33.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 43",
-      "titulo": "A 9ª que dá cor em Fá (F)",
-      "resumo": "Fadd9 e Bbadd9 em três posições; condução com Gm9 e Cadd9; louvor lento até 74 bpm.",
+      "rotulo": "Teclado · Dia 44",
+      "titulo": "A esquerda que respira em Si bemol (Bb)",
+      "resumo": "Arpejo 1–5–9 na esquerda; levada 1–5–9–5; baixo em F/A e Bb/D; louvor até 72 bpm.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
