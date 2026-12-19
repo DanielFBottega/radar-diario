@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-18T08:23:35-03:00",
-  "data": "Sex, 18 dez",
+  "atualizado": "2026-12-19T08:23:35-03:00",
+  "data": "Sáb, 19 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "Anthropic abre catálogo de 270 hipóteses de biologia",
-      "resumo": "IA da OpenAI propõe ataque ao Bitcoin; chip Jalapeño 17x mais eficiente em teste.",
+      "titulo": "Google lança Gemini Helium, mais rápido e econômico",
+      "resumo": "ChatGPT conversa vendo vídeo e tela; próximo Opus barra pesquisa de pré-treino.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 44",
-      "titulo": "João 16:16–33 · “Eu venci o mundo”",
-      "resumo": "Para memorizar: João 16:33.",
+      "rotulo": "Estudo · Dia 45",
+      "titulo": "João 17:1–19 · Jesus ora pelos seus",
+      "resumo": "Para memorizar: João 17:3.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 44",
-      "titulo": "A esquerda que respira em Si bemol (Bb)",
-      "resumo": "Arpejo 1–5–9 na esquerda; levada 1–5–9–5; baixo em F/A e Bb/D; louvor até 72 bpm.",
+      "rotulo": "Teclado · Dia 45",
+      "titulo": "O G7 que puxa para o Cm (Mi bemol)",
+      "resumo": "Campo de Eb; G → G7 → Cm; G7/B com baixo cromático; baixo descendente até 72 bpm.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
