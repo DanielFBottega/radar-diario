@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-19T08:23:35-03:00",
-  "data": "Sáb, 19 dez",
+  "atualizado": "2026-12-20T08:23:52-03:00",
+  "data": "Dom, 20 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "Google lança Gemini Helium, mais rápido e econômico",
-      "resumo": "ChatGPT conversa vendo vídeo e tela; próximo Opus barra pesquisa de pré-treino.",
+      "titulo": "Agentes do Google resolvem problemas de matemática",
+      "resumo": "Falha crítica explorada no ServiceNow; OpenAI: pesquisadores perdem o fio do Codex.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 45",
-      "titulo": "João 17:1–19 · Jesus ora pelos seus",
-      "resumo": "Para memorizar: João 17:3.",
+      "rotulo": "Estudo · Dia 46",
+      "titulo": "João 17:20–26 · Para que todos sejam um",
+      "resumo": "Para memorizar: João 17:21.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 45",
-      "titulo": "O G7 que puxa para o Cm (Mi bemol)",
-      "resumo": "Campo de Eb; G → G7 → Cm; G7/B com baixo cromático; baixo descendente até 72 bpm.",
+      "rotulo": "Teclado · Dia 46",
+      "titulo": "A7 leva ao Dm, E7 leva ao Am (Dó)",
+      "resumo": "Campo de C; Am → A7 → Dm; Em → E7 → Am; E7/G# e A7/C# com baixo que sobe.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
