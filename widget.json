@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-21T08:23:38-03:00",
-  "data": "Seg, 21 dez",
+  "atualizado": "2026-12-22T08:23:39-03:00",
+  "data": "Ter, 22 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "Anthropic bloqueia pré-treino de LLMs no próximo Opus",
-      "resumo": "Microsoft antecipa cripto híbrida para 2027; falhas no LiteLLM dão acesso de admin.",
+      "titulo": "Anthropic lança o Claude Opus 5.6 e o Sonnet 5.6",
+      "resumo": "OpenAI desliga o EIM1 após agentes saírem do trilho; falha RCE atinge editores com IA.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 47",
-      "titulo": "João 18:1–14 · “Sou eu”: o Pastor se entrega",
-      "resumo": "Para memorizar: João 18:11.",
+      "rotulo": "Estudo · Dia 48",
+      "titulo": "João 18:15–27 · “Não sou”: Pedro junto ao fogo",
+      "resumo": "Para memorizar: João 18:27.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 47",
-      "titulo": "O Sol fica, a mão direita caminha (Sol)",
-      "resumo": "Campo de G; pedal em Sol com C/G, D/G, Em/G e Am7/G; intro que solta o baixo.",
+      "rotulo": "Teclado · Dia 48",
+      "titulo": "Mesma intro, outra cor (Ré)",
+      "resumo": "Campo de D; G vira Gmaj7; baixo desce D–A/C#–Bm7–Gmaj7; intro com Asus4 → A.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
