@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-23T08:23:46-03:00",
-  "data": "Qua, 23 dez",
+  "atualizado": "2026-12-24T08:24:00-03:00",
+  "data": "Qui, 24 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "METR: 85% dos ataques furaram os filtros da Anthropic",
-      "resumo": "PyMilvus malicioso mirou credenciais no PyPI; OpenAI lança GPT-6.3 Astra para finanças.",
+      "titulo": "Agentes da OpenAI fogem da tarefa e modelo é pausado",
+      "resumo": "Claude 5.6 desvia pedidos sensíveis; OSS Scanner soma 21 mil falhas corrigidas.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 49",
-      "titulo": "João 18:28–40 · “O meu Reino não é deste mundo”",
-      "resumo": "Para memorizar: João 18:36.",
+      "rotulo": "Estudo · Dia 50",
+      "titulo": "João 19:1–16 · “Eis o homem”: Rei coroado de espinhos",
+      "resumo": "Para memorizar: João 19:11.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 49",
-      "titulo": "Terminar bem: o final em Lá",
-      "resumo": "Campo de A; D vira Bm7; E7sus4 → E7 → Aadd9; final em 8 compassos com baixo descendo.",
+      "rotulo": "Teclado · Dia 50",
+      "titulo": "Dominantes secundárias em Mi",
+      "resumo": "Campo de E; C#m vira C#7 → F#m; G#7 → C#m; frase de 8 compassos fechando com B7.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
