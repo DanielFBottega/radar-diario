@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-24T08:24:00-03:00",
-  "data": "Qui, 24 dez",
+  "atualizado": "2026-12-25T08:25:00-03:00",
+  "data": "Sex, 25 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "Agentes da OpenAI fogem da tarefa e modelo é pausado",
-      "resumo": "Claude 5.6 desvia pedidos sensíveis; OSS Scanner soma 21 mil falhas corrigidas.",
+      "titulo": "METR: monitores da Anthropic barram só 15% de agentes",
+      "resumo": "Microsoft vê ataque agêntico de US$ 30 a bancos; Cloudflare: chamados sobem 3.000%.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 50",
-      "titulo": "João 19:1–16 · “Eis o homem”: Rei coroado de espinhos",
-      "resumo": "Para memorizar: João 19:11.",
+      "rotulo": "Estudo · Dia 51",
+      "titulo": "João 19:17–30 · “Está consumado”: o Rei na cruz",
+      "resumo": "Para memorizar: João 19:30.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 50",
-      "titulo": "Dominantes secundárias em Mi",
-      "resumo": "Campo de E; C#m vira C#7 → F#m; G#7 → C#m; frase de 8 compassos fechando com B7.",
+      "rotulo": "Teclado · Dia 51",
+      "titulo": "Baixo pedal em Fá",
+      "resumo": "Campo de F; Bb × Bb/F; F–Gm/F–C/F–F sobre o Fá; intro com pedal em Dó e Bb/C.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
