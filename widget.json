@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-25T08:25:00-03:00",
-  "data": "Sex, 25 dez",
+  "atualizado": "2026-12-26T08:24:00-03:00",
+  "data": "Sáb, 26 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "METR: monitores da Anthropic barram só 15% de agentes",
-      "resumo": "Microsoft vê ataque agêntico de US$ 30 a bancos; Cloudflare: chamados sobem 3.000%.",
+      "titulo": "Ataques com IA crescem, mas phishing ainda é a porta",
+      "resumo": "Google acha backdoor no anacron; BBVA veta senha bancária em agentes de IA.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 51",
-      "titulo": "João 19:17–30 · “Está consumado”: o Rei na cruz",
-      "resumo": "Para memorizar: João 19:30.",
+      "rotulo": "Estudo · Dia 52",
+      "titulo": "João 19:31–42 · O lado traspassado e o túmulo novo",
+      "resumo": "Para memorizar: João 19:34.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 51",
-      "titulo": "Baixo pedal em Fá",
-      "resumo": "Campo de F; Bb × Bb/F; F–Gm/F–C/F–F sobre o Fá; intro com pedal em Dó e Bb/C.",
+      "rotulo": "Teclado · Dia 52",
+      "titulo": "Levadas de mão esquerda em Sib",
+      "resumo": "Campo de Bb; levadas em oitava, quinta e oitava e arpejo 1–5–8–10 no louvor.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
