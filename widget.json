@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-26T08:24:00-03:00",
-  "data": "Sáb, 26 dez",
+  "atualizado": "2026-12-27T08:24:00-03:00",
+  "data": "Dom, 27 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "Ataques com IA crescem, mas phishing ainda é a porta",
-      "resumo": "Google acha backdoor no anacron; BBVA veta senha bancária em agentes de IA.",
+      "titulo": "Vazamento na NHG Health expõe dados de 1,1 milhão",
+      "resumo": "Claude ganha logins salvos; Microsoft refaz app Fotos do Windows com agentes de IA.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 52",
-      "titulo": "João 19:31–42 · O lado traspassado e o túmulo novo",
-      "resumo": "Para memorizar: João 19:34.",
+      "rotulo": "Estudo · Dia 53",
+      "titulo": "João 20:1–18 · O sepulcro vazio e o chamado pelo nome",
+      "resumo": "Para memorizar: João 20:16.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 52",
-      "titulo": "Levadas de mão esquerda em Sib",
-      "resumo": "Campo de Bb; levadas em oitava, quinta e oitava e arpejo 1–5–8–10 no louvor.",
+      "rotulo": "Teclado · Dia 53",
+      "titulo": "Rearranjo de introdução em Mib (Eb)",
+      "resumo": "Campo de Eb; Ebmaj7 e Eb6, sus2 e sus4 e intro com baixo descendo Mib–Ré–Dó–Láb.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
