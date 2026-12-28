@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-27T08:24:00-03:00",
-  "data": "Dom, 27 dez",
+  "atualizado": "2026-12-28T08:24:00-03:00",
+  "data": "Seg, 28 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "Vazamento na NHG Health expõe dados de 1,1 milhão",
-      "resumo": "Claude ganha logins salvos; Microsoft refaz app Fotos do Windows com agentes de IA.",
+      "titulo": "Mistral alerta invasão a sandboxes do Vibe",
+      "resumo": "Anthropic desliga checagem de dispositivo; fraude via ERP atinge 50 firmas na China.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 53",
-      "titulo": "João 20:1–18 · O sepulcro vazio e o chamado pelo nome",
-      "resumo": "Para memorizar: João 20:16.",
+      "rotulo": "Estudo · Dia 54",
+      "titulo": "João 20:19–31 · Paz, Espírito e a confissão de Tomé",
+      "resumo": "Para memorizar: João 20:28.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 53",
-      "titulo": "Rearranjo de introdução em Mib (Eb)",
-      "resumo": "Campo de Eb; Ebmaj7 e Eb6, sus2 e sus4 e intro com baixo descendo Mib–Ré–Dó–Láb.",
+      "rotulo": "Teclado · Dia 54",
+      "titulo": "Rearranjo de final em Dó (C)",
+      "resumo": "IV–iv (F–Fm–C), cadência Gsus4→G e final Fmaj7–Fm6–Gsus4–Cmaj7.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
