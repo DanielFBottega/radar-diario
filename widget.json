@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-29T08:25:00-03:00",
-  "data": "Ter, 29 dez",
+  "atualizado": "2026-12-30T08:25:00-03:00",
+  "data": "Qua, 30 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "Falha nota 10 em servidores MCP do UI-TARS é explorada",
-      "resumo": "Ansible Galaxy fora do ar após invasão; gateways LiteLLM expostos viram alvo.",
+      "titulo": "Invasor copia código de dois modelos Gemini 4 do Google",
+      "resumo": "Chefes de IA vão depor na Câmara dos EUA; Anthropic desliga coletor do Claude Desktop.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 55",
-      "titulo": "João 21:1–14 · A pesca milagrosa e o café na praia",
-      "resumo": "Para memorizar: João 21:7.",
+      "rotulo": "Estudo · Dia 56",
+      "titulo": "João 21:15–25 · “Tu me amas?”: Pedro restaurado",
+      "resumo": "Para memorizar: João 21:17.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 55",
-      "titulo": "Dominantes secundárias em Sol (G)",
-      "resumo": "A7/C# para D, E7/G# para Am e a escada do baixo Sol–Sol#–Lá–Dó#–Ré.",
+      "rotulo": "Teclado · Dia 56",
+      "titulo": "Baixo pedal em Ré (D)",
+      "resumo": "D–G/D–D–A/D sobre o Ré, I–vi–IV–V com pedal e soltar o baixo no Bm.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
