@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-30T08:25:00-03:00",
-  "data": "Qua, 30 dez",
+  "atualizado": "2026-12-31T08:23:54-03:00",
+  "data": "Qui, 31 dez",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "Invasor copia código de dois modelos Gemini 4 do Google",
-      "resumo": "Chefes de IA vão depor na Câmara dos EUA; Anthropic desliga coletor do Claude Desktop.",
+      "titulo": "EUA mandam migrar já DSA e Diffie-Hellman antigo",
+      "resumo": "SpaceX usou o Claude para treinar o Grok; agente de IA Numa atacou servidores HaloPSA.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 56",
-      "titulo": "João 21:15–25 · “Tu me amas?”: Pedro restaurado",
-      "resumo": "Para memorizar: João 21:17.",
+      "rotulo": "Estudo · Dia 57",
+      "titulo": "Atos 1:1–11 · “Sereis minhas testemunhas”: a ascensão",
+      "resumo": "Para memorizar: Atos 1:8.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 56",
-      "titulo": "Baixo pedal em Ré (D)",
-      "resumo": "D–G/D–D–A/D sobre o Ré, I–vi–IV–V com pedal e soltar o baixo no Bm.",
+      "rotulo": "Teclado · Dia 57",
+      "titulo": "Levadas de mão esquerda em Lá (A)",
+      "resumo": "Oitava, tônica e quinta e arpejo 1–5–8–10 sobre A, E, F#m e D.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
