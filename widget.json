@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-31T08:23:54-03:00",
-  "data": "Qui, 31 dez",
+  "atualizado": "2027-01-01T08:24:00-03:00",
+  "data": "Sex, 1 jan",
   "itens": [
     {
       "tipo": "tech",
       "rotulo": "Tech IA",
-      "titulo": "EUA mandam migrar já DSA e Diffie-Hellman antigo",
-      "resumo": "SpaceX usou o Claude para treinar o Grok; agente de IA Numa atacou servidores HaloPSA.",
+      "titulo": "Invasor copia código de dois modelos do Gemini 4",
+      "resumo": "Leis de IA entram em vigor em estados dos EUA; ChatGPT Desktop enviava código à OpenAI.",
       "link": "https://claude.ai/artifact/5hPF8GLeTsyvoUoxk444ZL"
     },
     {
       "tipo": "biblia",
-      "rotulo": "Estudo · Dia 57",
-      "titulo": "Atos 1:1–11 · “Sereis minhas testemunhas”: a ascensão",
-      "resumo": "Para memorizar: Atos 1:8.",
+      "rotulo": "Estudo · Dia 58",
+      "titulo": "Atos 1:12–26 · Perseverando em oração: Matias",
+      "resumo": "Para memorizar: Atos 1:14.",
       "link": "https://claude.ai/artifact/CZK7E8pxrsEYZsueBGp55c"
     },
     {
       "tipo": "piano",
-      "rotulo": "Teclado · Dia 57",
-      "titulo": "Levadas de mão esquerda em Lá (A)",
-      "resumo": "Oitava, tônica e quinta e arpejo 1–5–8–10 sobre A, E, F#m e D.",
+      "rotulo": "Teclado · Dia 58",
+      "titulo": "Inversões em louvores lentos em Mi (E)",
+      "resumo": "Baixo desce E–B/D#–C#m–C#m/B e A–E/G#–F#m7–B; baixo sobe no pré-refrão.",
       "link": "https://claude.ai/artifact/UZjNSDMZvCTmzte9wxh7CP"
     }
   ]
